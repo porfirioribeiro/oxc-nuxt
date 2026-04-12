@@ -9,12 +9,12 @@
     "lint": "oxlint --type-aware --type-check"
   },
   "dependencies": {
-    "nuxt": "^4.3.0",
+    "nuxt": "^4.4.2",
     "oxc-nuxt": "workspace:../"
   },
   "devDependencies": {
-    "oxfmt": "^0.42.0",
-    "oxlint": "^1.43.0",
-    "oxlint-tsgolint": "^0.18.1"
+    "oxfmt": "^0.44.0",
+    "oxlint": "^1.59.0",
+    "oxlint-tsgolint": "^0.20.0"
   }
 }
