@@ -15,6 +15,7 @@ export default defineConfig({
   },
   rules: {
     'import/max-dependencies': 'off',
+    'typescript/prefer-readonly-parameter-types': 'off',
   },
   ignorePatterns: ['playground/**/*', 'test/fixtures/**/*'],
 
