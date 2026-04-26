@@ -13,7 +13,7 @@
     "oxc-nuxt": "workspace:../"
   },
   "devDependencies": {
-    "oxfmt": "^0.44.0",
+    "oxfmt": "^0.46.0",
     "oxlint": "^1.59.0",
     "oxlint-tsgolint": "^0.20.0"
   }
