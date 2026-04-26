@@ -50,7 +50,7 @@
     "bumpp": "^11.0.1",
     "changelogen": "^0.6.2",
     "nuxt": "^4.4.2",
-    "oxfmt": "^0.44.0",
+    "oxfmt": "^0.46.0",
     "oxlint": "^1.59.0",
     "oxlint-tsgolint": "^0.20.0",
     "tinyexec": "^1.1.1",
