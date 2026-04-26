@@ -52,7 +52,7 @@
     "nuxt": "^4.4.2",
     "oxfmt": "^0.44.0",
     "oxlint": "^1.59.0",
-    "oxlint-tsgolint": "^0.20.0",
+    "oxlint-tsgolint": "^0.22.0",
     "tinyexec": "^1.1.1",
     "typescript": "~6.0.2",
     "unbuild": "^3.6.1",
